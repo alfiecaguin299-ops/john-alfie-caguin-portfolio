@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A personal collection of sunset photos chosen by John Alfie A. Caguin.">
+    <title>Gallery — John Alfie Caguin</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="index.html">JA<span>.</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About me</a>
+        <a aria-current="page" href="gallery.html">Gallery</a>
+      </nav>
+    </header>
+
+    <main class="page-main gallery-main">
+      <section class="page-heading gallery-heading">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Things I like to look at</p>
+        <h1>Chasing the<br><span>last light.</span></h1>
+        <p class="page-intro">There’s something about a sunset that makes you pause for a moment. This is a little space for the ones I want to remember.</p>
+      </section>
+
+      <section class="gallery-section" aria-labelledby="gallery-title">
+        <div class="gallery-toolbar">
+          <div>
+            <p class="small-label">MY SUNSET COLLECTION</p>
+            <h2 id="gallery-title">The gallery <span id="photo-count"></span></h2>
+          </div>
+          <div class="upload-control">
+            <input id="photo-input" class="visually-hidden" type="file" accept="image/*" multiple>
+            <label class="button button-dark upload-button" for="photo-input">Add your photos <span aria-hidden="true">＋</span></label>
+            <p>Choose sunset photos from your device</p>
+          </div>
+        </div>
+
+        <p id="gallery-status" class="gallery-status" role="status" aria-live="polite"></p>
+        <div id="photo-grid" class="photo-grid"></div>
+        <div id="empty-gallery" class="empty-gallery" hidden>
+          <span class="empty-sun" aria-hidden="true"></span>
+          <h3>A little room for your sunsets.</h3>
+          <p>Your photos will show up here. Pick one or a few from your device to get started.</p>
+          <label class="text-link empty-upload" for="photo-input">Choose photos <span aria-hidden="true">→</span></label>
+        </div>
+        <p class="gallery-footnote">Photos are saved only in this browser on this device. They aren’t uploaded to a server.</p>
+      </section>
+
+      <p class="back-link"><a href="about.html">← About me</a><a href="index.html">Back to home →</a></p>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span data-year></span> John Alfie A. Caguin</span>
+      <a href="about.html">A little about me <span aria-hidden="true">↗</span></a>
+    </footer>
+    <script src="site.js"></script>
+    <script src="gallery.js"></script>
+  </body>
+</html>
